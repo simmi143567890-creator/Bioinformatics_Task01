@@ -46,7 +46,7 @@ python sequence_analysis.py sequence.fasta --output results.csv
 - Ambiguous bases: 0
 
 ## Author
-Your Name
+Simmi Indolia
 
 ## Conclusion
 The Python script successfully processes a public
