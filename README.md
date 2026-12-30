@@ -10,7 +10,7 @@ length, GC content and nucleotide composition.
 - Organism: SARS-CoV-2
 - Reference accession: NC_045512.2
 - Source: NCBI Nucleotide Database
-- Sequence length: 29,903 bp
+- Sequence length: 29,903 nucleotides (nt)
 
 ## Features
 - Automated FASTA file parsing
@@ -36,7 +36,7 @@ length, GC content and nucleotide composition.
 python sequence_analysis.py sequence.fasta --output results.csv
 
 ## Results
-- Sequence length: 29,903 bp
+- Sequence length: 29,903 nucleotides (nt)
 - GC content: 37.97%
 - Adenine: 8,954
 - Thymine: 9,594
